@@ -25620,6 +25620,23 @@
     },
     {
       "categories" : [
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/BatchRouter/ZipWiz/main/site/assets/zipwiz.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://batchrouter.github.io/ZipWiz/",
+      "repo_url" : "https://github.com/BatchRouter/ZipWiz",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/BatchRouter/ZipWiz/main/docs/media/readme.png",
+        "https://raw.githubusercontent.com/BatchRouter/ZipWiz/main/site/assets/zipwiz-desktop.png"
+      ],
+      "short_description" : "Archive manager that browses and extracts common archives and creates small, verified archives.",
+      "title" : "ZipWiz"
+    },
+    {
+      "categories" : [
         "finder",
         "terminal",
         "utilities"
