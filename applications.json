@@ -20736,6 +20736,24 @@
     },
     {
       "categories" : [
+        "utilities",
+        "system"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/BatchRouter/SpaceWiz/main/assets/spacewiz.png",
+      "languages" : [
+        "rust"
+      ],
+      "official_site" : "https://batchrouter.github.io/SpaceWiz/",
+      "repo_url" : "https://github.com/BatchRouter/SpaceWiz",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/BatchRouter/SpaceWiz/main/docs/media/readme.png",
+        "https://raw.githubusercontent.com/BatchRouter/SpaceWiz/main/docs/spacewiz-map.png"
+      ],
+      "short_description" : "Visual disk space analyzer that maps folders in a treemap and lists cleanup candidates for review.",
+      "title" : "SpaceWiz"
+    },
+    {
+      "categories" : [
         "development",
         "utilities"
       ],
